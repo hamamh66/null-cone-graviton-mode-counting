@@ -3,12 +3,17 @@
   "upload_type": "software",
   "description": "Notebook and data reproducing the mode counts, tables and figure of the article 'Graviton mode counting under a quadratic focusing budget on a spherical null cone'.",
   "creators": [
-    {"name": "Ghadi, Yazeed Yasin", "affiliation": "Al Ain University"},
-    {"name": "Zayoud, Rahma", "affiliation": "Université de Moncton"},
-    {"name": "Guizani, Sghaier", "affiliation": "Alfaisal University"},
-    {"name": "Alreshidi, Ibrahim", "affiliation": "University of Ha'il"},
-    {"name": "Hamam, Habib", "affiliation": "Université de Moncton"}
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton"
+    }
   ],
   "license": "MIT",
-  "keywords": ["causal diamond", "null cone", "Hawking mass", "graviton mode counting", "entropy bounds"]
+  "keywords": [
+    "causal diamond",
+    "null cone",
+    "Hawking mass",
+    "graviton mode counting",
+    "entropy bounds"
+  ]
 }

@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24734093.svg)](https://doi.org/10.5281/zenodo.24734093)
 
-Code and data for the article *Graviton mode counting under a quadratic focusing budget on a spherical null cone* (Y. Y. Ghadi, R. Zayoud, S. Guizani, I. Alreshidi and H. Hamam).
+Author: Habib Hamam.
+
+Code and data for the article *Graviton mode counting under a quadratic focusing budget on a spherical null cone*.
 
 For linearized vacuum gravitons on the light cone of a spherical causal diamond, the second variation of the Hawking mass of the corner is a quadratic functional of the shear and twist on the cone. Its symplectic eigenvalues give the cost of one quantum of each mode. This repository computes the number of modes whose cost lies below a threshold, compares it with the leading-order estimate N = (1 - ε³)(sν)³/(18π⁴), and checks the computation.
 
@@ -37,7 +39,7 @@ Results are written to `./outputs` (or to Google Drive when run in Colab).
 
 ## Citation
 
-Archived release: Y. Y. Ghadi, R. Zayoud, S. Guizani, I. Alreshidi and H. Hamam, *Graviton mode counting under a quadratic focusing budget on a spherical null cone: code and data*, version v1.0.0, Zenodo (2026), https://doi.org/10.5281/zenodo.24734093.
+Archived release: H. Hamam, *Graviton mode counting under a quadratic focusing budget on a spherical null cone: code and data*, version v1.0.0, Zenodo (2026), https://doi.org/10.5281/zenodo.24734093.
 
 ## License
 
